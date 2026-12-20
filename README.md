@@ -1,196 +1,69 @@
-<div align="center">
-
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=F7B801&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Hong+Zhe;CS+Student+%40+De+Anza+College;AI+%7C+ML+%7C+Full+Stack+Developer;Hackathon+Enthusiast+%F0%9F%8F%86" alt="Typing SVG" /></a>
-
-<!-- Profile Views -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=hzng&label=Profile%20Views&color=F7B801&style=flat" alt="Profile Views" />
-</p>
-
-<!-- Social Badges -->
-<p>
-  <a href="https://www.linkedin.com/in/hong-zhe-ng-0777032b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/hz.2707">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:hzngstreamer@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-```yaml
-name: Hong Zhe
-education: Computer Science @ De Anza College
-location: "Building the future, one commit at a time"
-interests:
-  - Artificial Intelligence & Machine Learning
-  - Full Stack Web Development
-  - VR/AR Game Development
-  - Hackathons & Startup Culture
-currently_learning:
-  - "The Odin Project (Full Stack)"
-  - Prompt Engineering & Agentic AI
-  - College Mathematics (Calculus, Linear Algebra)
-```
-
-> 🎯 **Mission:** Specialize in AI & ML, find a team, and build a startup that matters.
-
----
-
-## ⏳ My Journey
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-### 🕰️ Past
-- 💻 Programming since **age 11**
-- 🤖 **Chumbaka Asia Certified:**
-  - Arduino (C++)
-  - ESP32 (PlatformIO)
-  - Mobile Apps (MIT App Inventor)
-- 🎮 Game Dev with **GDevelop** — *Created a course for Chumbaka*
-- 🥽 **VR Development** with Unity (C#)
-- 🐍 Python ecosystem: Matplotlib, Pandas, Seaborn, Streamlit, Keras, XGBoost, Scikit-learn, Ollama, Hugging Face
-
-  </td>
-  <td width="33%" valign="top">
-
-### ⚡ Present
-- 🧠 Mastering **Prompt Engineering** & Agentic Loops
-- 💰 Vibe-coding a **Money Manager App** *(React, Supabase, TypeScript, TailwindCSS)*
-- 🏃 Exploring **Hackathons**
-- 📚 Started **The Odin Project** for full-stack mastery
-
-  </td>
-  <td width="33%" valign="top">
-
-### 🚀 Future
-- 📐 Excel at **College Math** (Calculus, Linear Algebra)
-- 🤖 **Specialize in AI & ML**
-- 🚀 **Find a team & build a startup**
-
-  </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-### Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/>
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/XGBoost-EB5424?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO"/>
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-</p>
-
----
-
-## 🏆 Achievements & Competitions
-
-<div align="center">
-
-| Competition | Level | Result |
-|-------------|-------|--------|
-| **YIC 2024** | State Level | 🥇 **Gold Placement** |
-| **YIC 2024** | National Level | 🎖️ **Top 15 Finalist** |
-| **World Youth Scientist Innovation Invention 2025** | International Level | 🥇 **Gold Placement** |
-| **Next Gen Teen Exchange 2025 (Lab 1)** | — | 🏆 **Winner** |
-| **Next Gen Teen Exchange 2025 (Lab 2)** | — | 🏆 **Winner** |
-| **Next Gen Teen Exchange 2025 (Finalist Camp)** | — | 🏆 **Winner** |
-
-</div>
-
----
-
-## 💼 Experience
-
-**🔬 HQ Research & Development Intern** @ **Chumbaka Asia** *(2026 — 2 months)*
-- Developed curriculum and technical content
-- Worked with Arduino, ESP32, and IoT solutions
-- Contributed to ed-tech innovation in Asia
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hzng&theme=github-compact" width="100%" />
-
-<br/><br/>
-
-<!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hzng&theme=radical&hide_border=true&border_radius=8" width="700" />
-
-<br/><br/>
-
-<!-- Static SVGs generated by GitHub Actions (reliable, no rate limits) -->
-<img height="165" src="./assets/stats.svg" />
-&nbsp;&nbsp;
-<img height="165" src="./assets/top-langs.svg" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
+![Hong Zhe Ng · AI Agent Harness Engineering](./hzng-banner.png)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hong-zhe-ng-0777032b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Hong%20Zhe%20Ng-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/hz.2707">
-    <img src="https://img.shields.io/badge/Instagram-@hz.2707-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:hzngstreamer@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hzngstreamer@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/hong-zhe-ng-0777032b2/">LinkedIn</a> ·
+  <a href="mailto:hzngstreamer@gmail.com">Email</a> ·
+  <a href="https://instagram.com/hz.2707">Instagram</a>
 </p>
 
-<div align="center">
+I’m **Hong Zhe**, a computer science student at **De Anza College**. I’ve built route planners for cyclists, brought an AI agent to Android, and taught students how to turn code into working circuits.
 
-### 💡 *"Code is like humor. When you have to explain it, it's bad."* — Cory House
+I’m focusing on **AI agent harness engineering**. I’m especially interested in how agents recover from interrupted tool calls. I also work with maps, applied machine learning, and embedded systems.
 
-</div>
+## Hackathon wins
+
+**[BikerMap](https://github.com/hzng/bikermap)** · [**Innovation Intern**](https://devpost.com/software/bikescape) · STEMergent Hacks 2026<br>
+We earned an internship opportunity for a bike map that scores streets using **8,931 Street View images**. With scores precomputed, routes took **about 9 ms** on a laptop.
+
+**[Bikescape](https://github.com/blar-tw/Dahacks)** · [**2nd place**](https://devpost.com/software/ridescape) · De Anza Hackathon 5.0<br>
+Our map lets Cupertino cyclists trade a few extra minutes for quieter, greener streets. I built the park discovery prototype for Nature mode using OpenStreetMap.
+
+## Experience at Chumbaka
+
+**Technical Intern** · HQ Research & Development<br>
+<sub>June–August 2026</sub>
+
+- Built the main features of an automated dashboard for Chumbaka’s learning management system.
+- Used XGBoost to study how students’ digital badges related to their assessment scores.
+- Created interactive lessons for the Sime Darby Young Innovators Challenge National Innovation Summit.
+
+**Electronics Tutor & Student Mentor** · Cyberjaya<br>
+<sub>2026</sub>
+
+I went from student to tutor at Chumbaka. I taught Scratch and Arduino, debugged code and circuits with students, and helped them prepare projects for competitions.
+
+## Selected projects
+
+**[Hermes Pocket](https://github.com/hzng/hermes-pocket)** · Android<br>
+I built a mobile client for Hermes Agent that turns chat replies into reusable layouts, like a transit timeline. You can also edit Obsidian notes from your phone.
+
+**[SPHEREx Observation Lab](https://github.com/hzng/nasaSpace)** · Python & JavaScript<br>
+Track an asteroid or comet across NASA infrared images in the browser, then compare its motion with predictions from JPL Horizons.
+
+**[Hozu Fitness](https://github.com/hzng/Hozu)** · MIT App Inventor<br>
+I led a team building an Android workout coach with form tracking and progressive training plans. My brother and I took Hozu 2.0 to Indonesia and won international gold.
+
+## Earlier awards
+
+- **2025 · International gold** — WYSII, Medan, Indonesia · Hozu Fitness 2.0
+- **2025 · Three wins** — Next Gen Teen Exchange · Lab 1, Lab 2, and Finalist Camp
+- **2024 · State gold and national top 15** — Young Innovators Challenge, Malaysia · Hozu Fitness
+
+<details>
+<summary><strong>Tools I work with</strong></summary>
+
+- **Data and mapping** · Python, pandas, scikit-learn, XGBoost, NetworkX, OpenStreetMap
+- **Apps and web** · TypeScript, React, FastAPI, Supabase, MIT App Inventor
+- **Hardware and games** · C++, Arduino, ESP32, PlatformIO, C#, Unity, GDevelop
+
+</details>
+
+<details>
+<summary><strong>GitHub stats</strong></summary>
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub statistics for hzng">
+  <img src="./assets/top-langs.svg" alt="Most used languages">
+</p>
+
+</details>
